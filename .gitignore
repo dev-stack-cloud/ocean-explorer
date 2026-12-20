@@ -1,0 +1,4 @@
+node_modules/
+*.blend1
+.env*
+work/

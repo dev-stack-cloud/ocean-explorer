@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,user-scalable=no,viewport-fit=cover">
+<title>Ocean Explorer · Морская экспедиция</title>
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 40 40'%3E%3Cpath fill='%23edca8b' d='M20 0L24 16L40 20L24 24L20 40L16 24L0 20L16 16Z'/%3E%3C/svg%3E">
+  <script type="module" crossorigin src="./assets/index-qgMPsoli.js"></script>
+  <link rel="stylesheet" crossorigin href="./assets/index--uiUVz63.css">
+</head>
+<body>
+<canvas id="view"></canvas>
+<div id="screen">
+<header>
+<button id="brand" data-action="journal" title="Судовой журнал (J)">
+<svg viewBox="0 0 64 64" class="rose"><circle cx="32" cy="32" r="22"/><circle cx="32" cy="32" r="25" stroke-dasharray="1 3"/><path d="M12 12L36 28L52 52L28 36ZM12 52L28 28L52 12L36 36Z"/><path d="M32 1L37 27L63 32L37 37L32 63L27 37L1 32L27 27Z" fill="#102e3e"/><path fill="currentColor" d="M32 1L32 32L27 27ZM63 32H32L37 27ZM32 63V32L37 37ZM1 32H32L27 37Z"/></svg>
+<span>Ocean<small>Explorer</small></span></button>
+<div id="bearing"><canvas id="scale" width="920" height="96"></canvas><div id="degrees"></div></div>
+<nav><div id="time"></div><button data-action="journal" title="Судовой журнал (J)" id="book"></button><button data-action="sound" title="Звук (V)" id="sound"></button><button data-action="pause" title="Пауза (Esc)" id="pause"></button></nav>
+</header>
+<div id="target"></div><div id="toast"></div>
+<div id="info"></div>
+<div id="gauge"><canvas id="dial" width="288" height="288"></canvas><div id="reading"></div></div>
+<div id="helm"></div>
+<button id="chart" title="Карта экспедиции (M)" data-action="map"><canvas width="360" height="360" id="mini"></canvas><b>N</b><kbd>M</kbd></button>
+<div id="keys"></div>
+<div id="touch"><button data-key="KeyW">▲</button><button data-key="KeyA">◀</button><button data-key="KeyD">▶</button><button data-key="KeyS">▼</button></div>
+<div id="fishing"></div>
+</div>
+<div id="panel" hidden></div>
+<div id="load"><span>OCEAN EXPLORER</span><i></i><small>Поднимаем паруса</small></div></body></html>
